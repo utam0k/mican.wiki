@@ -1,1 +1,1 @@
-Welcome to the mrsh wiki!
+Welcome to the mican wiki!
